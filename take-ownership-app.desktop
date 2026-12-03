@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Preview and Take Ownership
+Comment=Review and restore directory ownership safely
+Icon=security-high
+Exec=/mnt/F/code/Automation/TakeOwnership/take-ownership.sh --gui
+Terminal=false
+StartupNotify=false
+Categories=Utility;

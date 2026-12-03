@@ -1,11 +1,12 @@
 [Desktop Entry]
 Type=Service
-Name=Take Ownership
+Name=Preview and Take Ownership
+Comment=Review a recursive ownership change before applying it
 MimeType=inode/directory;
 Actions=TakeOwnership;
 X-KDE-ServiceTypes=KonqPopupMenu/Plugin
 
 [Desktop Action TakeOwnership]
-Name=Take Ownership
+Name=Preview and Take Ownership…
 Icon=security-high
-Exec=/mnt/F/code/Automation/TakeOwnership/take-ownership.sh %f
+Exec="/mnt/F/code/Automation/TakeOwnership/take-ownership.sh" --gui %f
